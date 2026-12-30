@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 474" width="1000" height="474" role="img" aria-labelledby="title desc">
+<title id="title">Two paths from one Proxmox host</title>
+<desc id="desc">The management bridge uses its own untagged port to reach a switch. The Ubuntu guest uses a second bridge and a tagged trunk. The managed switch carries VLANs to OPNsense, where the guest's DHCP discovery was observed.</desc>
+<rect width="1000" height="474" rx="16" fill="#151a20"/>
+<g font-family="system-ui, sans-serif">
+ <text x="36" y="50" fill="#f5f0e6" font-size="28" font-weight="650">One host, two network paths</text>
+ <text x="965" y="48" text-anchor="end" fill="#c8c4bb" font-family="monospace" letter-spacing="1.3" font-size="16">HOMELAB  /  01</text>
+ <rect x="35" y="82" width="332" height="324" rx="10" fill="#1f2932" stroke="#46515d"/>
+ <text x="57" y="119" font-size="21" fill="#f5f0e6" font-weight="600">Proxmox host</text>
+ <rect x="56" y="141" width="290" height="101" rx="7" fill="#141c23"/>
+ <rect x="56" y="268" width="290" height="113" rx="7" fill="#141c23"/>
+ <text x="75" y="181" fill="#ecc18c" font-weight="600" font-size="21">Management</text>
+ <text x="75" y="212" fill="#d8dee5" font-size="18">Host bridge · NIC 1</text>
+ <text x="75" y="306" fill="#82dfc8" font-weight="600" font-size="21">Ubuntu guest</text>
+ <text x="75" y="339" fill="#d8dee5" font-size="18">VLAN-aware bridge</text>
+ <text x="75" y="363" fill="#d8dee5" font-size="18">NIC 2</text>
+ <rect x="539" y="142" width="160" height="218" rx="8" fill="#222d38" stroke="#647080"/>
+ <g stroke-width="3.2" fill="none">
+ <path d="M346 195 H539" stroke="#ecc18c" stroke-dasharray="10 6"/>
+ <path d="M346 324 H539 M699 250 H784" stroke="#82dfc8"/>
+ </g>
+ <g fill="#ecc18c"><circle cx="346" cy="195" r="5"/><circle cx="539" cy="195" r="5"/><text x="442" y="179" font-size="18" text-anchor="middle">Access port</text></g>
+ <g fill="#82dfc8"><circle cx="346" cy="324" r="5"/><path d="M527 317 L539 324 527 331Z M772 243 L784 250 772 257Z"/><text x="442" y="307" font-size="18" text-anchor="middle">Tagged trunk</text></g>
+ <text x="619" y="234" text-anchor="middle" font-weight="600" fill="#f5f0e6" font-size="21">Managed</text>
+ <text x="619" y="262" text-anchor="middle" font-weight="600" fill="#f5f0e6" font-size="21">switch</text>
+ <g fill="#788da1"><rect x="580" y="286" width="15" height="9"/><rect x="601" y="286" width="15" height="9"/><rect x="622" y="286" width="15" height="9"/><rect x="643" y="286" width="15" height="9"/></g>
+ <rect x="784" y="182" width="181" height="137" rx="8" fill="#1b3030" stroke="#82dfc8"/>
+ <g text-anchor="middle">
+ <text x="875" y="225" font-size="22" fill="#f5f0e6" font-weight="600">OPNsense</text>
+ <text x="875" y="261" font-size="19" fill="#82dfc8">DHCP request</text>
+ <text x="875" y="286" font-size="19" fill="#82dfc8">seen here</text>
+ </g>
+ <text x="37" y="448" font-size="18" fill="#c7d1db">The management page tests NIC 1. A guest request at the firewall tests the path through NIC 2.</text>
+</g>
+</svg>
