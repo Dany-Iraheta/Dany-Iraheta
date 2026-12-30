@@ -1,0 +1,25 @@
+# Local tooling
+.obsidian/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+# Keep originals, settings and exports outside the repository.
+Private-Lab/
+Sessions/
+Drafts/
+shots/
+raw/
+*.pcap
+*.pcapng
+*.log
+*.env
+.env*
+*.pem
+*.key
+*.p12
+*.ovpn
+*.conf
+*.zip
+local.settings.json
